@@ -7,14 +7,16 @@
 <meta name="description" content="Ron McLeod is 85 and feels 25. His morning ritual, his daily habits, and the longevity programs built on them — a free 7-day guide, a 30-day program, and personalized coaching with Ron over Zoom.">
 <style>
   :root {
-    --forest: #1d3a2f;
-    --forest-deep: #12261e;
-    --gold: #c9a227;
+    --forest: #0F6E56;
+    --forest-deep: #085041;
+    --green-mid: #1D9E75;
+    --gold: #C9A84C;
     --gold-soft: #e8d9a0;
-    --cream: #faf7f0;
-    --ink: #22302a;
+    --cream: #FAF8F3;
+    --ink: #1C1C1C;
     --muted: #5c6b62;
     --line: #e3ddd0;
+    --warm: #F2EDE3;
     --white: #ffffff;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -192,10 +194,20 @@
   .facts li { padding: 9px 0; border-top: 1px solid var(--line); font-size: 0.98rem; }
   .facts li:first-child { border-top: none; }
   .facts strong { color: var(--forest-deep); }
+  .hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 44px; align-items: center; }
+  @media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } }
+  .hero-photo img { width: 100%; max-width: 360px; border-radius: 8px; display: block; }
+  .hero-photo figcaption { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.88rem; color: #b9c8bd; margin-top: 10px; }
+  .about-photo img { width: 100%; border-radius: 8px; display: block; }
+  .about-photo figcaption { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.88rem; color: var(--muted); margin-top: 8px; }
+  .about-photo { margin-bottom: 22px; }
+  .quote { font-size: 1.25rem; font-style: italic; color: var(--forest-deep); border-left: 4px solid var(--gold); padding: 6px 0 6px 20px; margin: 22px 0; }
+  .quote cite { display: block; font-size: 0.9rem; font-style: normal; font-family: 'Helvetica Neue', Arial, sans-serif; color: var(--muted); margin-top: 8px; }
+
 
   /* Guardrails */
   .note {
-    background: #f4efe2;
+    background: var(--warm);
     border-left: 4px solid var(--gold);
     padding: 22px 26px;
     border-radius: 0 6px 6px 0;
@@ -235,6 +247,7 @@
     <nav>
       <a href="#ritual">The Ritual</a>
       <a href="#programs">Programs</a>
+      <a href="#coaching">Coaching</a>
       <a href="#about">About Ron</a>
       <a href="#contact">Contact</a>
       <a href="/pt/">Português</a>
@@ -243,14 +256,21 @@
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Ron McLeod Longevity &middot; Salvador, Brazil</p>
-    <h1>85 years old. Feels 25.</h1>
-    <p class="lede">Ron McLeod walks 10+ kilometers a day, has done his morning ritual for over 500 days straight, and says he feels 25 at 85. This is the lifestyle, the morning rituals, and the daily habits behind that &mdash; filmed where Ron lives them, in Salvador, Brazil.</p>
-    <div class="cta-row">
-      <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Free%207-day%20longevity%20guide">Get the free 7-day guide</a>
-      <a class="btn-ghost" href="#ritual">Watch the morning ritual</a>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Ron McLeod Longevity &middot; Salvador, Brazil</p>
+      <h1>85 years old. Feels 25.</h1>
+      <p class="lede">Ron McLeod walks 10+ kilometers a day, has done his morning ritual for over 500 days straight, and says he feels 25 at 85. This is the lifestyle, the morning rituals, and the daily habits behind that &mdash; filmed where Ron lives them, in Salvador, Brazil.</p>
+      <div class="cta-row">
+        <!-- TODO: replace this mailto with the Google Form link once created — see signup-form-setup.md -->
+        <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Free%207-day%20longevity%20guide">Get the free 7-day guide</a>
+        <a class="btn-ghost" href="#ritual">Watch the morning ritual</a>
+      </div>
     </div>
+    <figure class="hero-photo">
+      <img src="ron-hero-workout-outdoors.jpg" alt="Ron McLeod doing dips on outdoor bars in Salvador, Brazil">
+      <figcaption>Ron, 85, on the outdoor bars in Salvador &mdash; barefoot, every morning.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -327,27 +347,41 @@
           <li><strong>Day 6 &mdash; Connection &amp; Purpose</strong></li>
           <li><strong>Day 7 &mdash; Living the Blueprint:</strong> your forever practice</li>
         </ul>
+        <!-- TODO: replace this mailto with the Google Form link once created — see signup-form-setup.md -->
         <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Free%207-day%20longevity%20guide">Send me the free guide</a>
+      </div>
+
+      <div class="card">
+        <p class="tag">Start small &middot; $7</p>
+        <h3>Morning Ritual Starter Kit</h3>
+        <p class="price">$7</p>
+        <p>Ron&rsquo;s 6-step morning, in a 7-day quick-start you can hold in your hands. The full morning ritual with plain how-to instructions, 7 power affirmations (one per day), a 7-day checklist, and a printable daily tracker. The first small step &mdash; and the first small yes.</p>
+        <ul>
+          <li><strong>The 6-step morning, in full:</strong> stillness, grounding, deep breathing, cold water, movement, affirmations &mdash; with timings.</li>
+          <li><strong>7 power affirmations:</strong> one per day, taken from Ron&rsquo;s course.</li>
+          <li><strong>7-day quick-start checklist + printable daily tracker.</strong></li>
+        </ul>
+        <a class="btn-outline" href="https://buy.stripe.com/dRm28s2Drg2TdFD8oc7wA02" target="_blank" rel="noopener">Get the starter kit &mdash; $7</a>
       </div>
 
       <div class="card">
         <p class="tag">The full program</p>
         <h3>30-Day Longevity Program</h3>
-        <p class="price">$297</p>
-        <p>Thirty days with Ron, one message a day &mdash; the complete Vitality Blueprint. Three phases that take you from your first morning ritual to a new identity. 30&ndash;45 minutes a day, built for ages 45&ndash;65: mindset, movement, and nutrition.</p>
+        <p class="price">$197</p>
+        <p>Thirty days with Ron, one message a day &mdash; the complete Vitality Blueprint. Three phases that take you from your first morning ritual to a new identity. 30&ndash;45 minutes a day, built for ages 45&ndash;65: mindset, movement, and nutrition. One-time payment, lifetime access, with a 30-day money-back guarantee.</p>
         <ul>
           <li><strong>Phase 1 &mdash; Foundation (Days 1&ndash;10):</strong> breath, affirmations, gentle movement, food, water, sleep, gratitude &mdash; your morning ritual is born.</li>
           <li><strong>Phase 2 &mdash; Breakthrough (Days 11&ndash;20):</strong> push through the wall, build stamina, calm stress, find your purpose.</li>
           <li><strong>Phase 3 &mdash; Identity (Days 21&ndash;30):</strong> the ritual stops being something you do and becomes who you are.</li>
           <li>Every day: a message from Ron, a morning ritual element, and a daily challenge.</li>
         </ul>
-        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=30-day%20longevity%20program%20—%20%24297">Join the 30-day program</a>
+        <a class="btn-outline" href="https://buy.stripe.com/28E9AU91PbMDatr8oc7wA01" target="_blank" rel="noopener">Join the 30-day program</a>
       </div>
 
       <div class="card">
         <p class="tag">One-to-one &middot; Via Zoom</p>
         <h3>Personalized Coaching with Ron</h3>
-        <p class="price">By plan <span>&mdash; ask for details</span></p>
+        <p class="price">From $497</p>
         <p>Ron&rsquo;s hands-on coaching, one to one over Zoom. A personalized plan built around your body, your schedule, and your starting point &mdash; with Ron walking you through it himself.</p>
         <ul>
           <li><strong>Personalized plan</strong> &mdash; built for you, not off a shelf</li>
@@ -355,13 +389,67 @@
           <li><strong>Direct feedback</strong> on your form, your routine, and your progress</li>
           <li><strong>Start free:</strong> a 30-minute Vitality Conversation with Ron &mdash; a genuine, no-pressure conversation about where you are and where you want to go</li>
         </ul>
-        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=Free%20Vitality%20Conversation%20with%20Ron">Book a free Vitality Conversation</a>
+        <a class="btn-outline" href="#coaching">See the coaching plans</a>
       </div>
     </div>
 
     <div class="note">
       <p><strong>What this is &mdash; and what it isn&rsquo;t.</strong> Live Like Ron is education about one man&rsquo;s lifestyle and habits, shared by Ron and Brian. It is not medical advice, diagnosis, or treatment, and it doesn&rsquo;t replace your doctor &mdash; especially if you have high blood pressure, a heart condition, or take medication. Cold showers, cold plunges, and intense routines have real contraindications. Check with your doctor before you start anything new, and listen to your body first.</p>
     </div>
+  </div>
+</section>
+
+<section id="coaching">
+  <div class="wrap">
+    <p class="kicker">One-to-one coaching with Ron</p>
+    <h2>Work with Ron himself</h2>
+    <p class="lead">Ron&rsquo;s coaching spots are limited &mdash; he works with every client personally, not through assistants or automated programs. Choose the level of support that calls to you. Every plan starts with a free 30-minute Vitality Conversation, so you both know it&rsquo;s a fit before you pay anything.</p>
+    <div class="three-col">
+      <div class="card">
+        <p class="tag">Starter</p>
+        <h3>The Vitality Jumpstart</h3>
+        <p class="price">$497 <span>&middot; 30-day program</span></p>
+        <ul>
+          <li>4 private 60-min sessions with Ron</li>
+          <li>Complete 7-Morning Vitality Blueprint</li>
+          <li>Daily affirmations audio library</li>
+          <li>Simple nutrition &amp; diet guide</li>
+          <li>Email support between sessions</li>
+        </ul>
+        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=The%20Vitality%20Jumpstart%20—%20%24497">Begin my journey</a>
+      </div>
+      <div class="card featured">
+        <p class="tag">&#9733; Most popular</p>
+        <h3>The 90-Day Transformation</h3>
+        <p class="price">$1,497 <span>&middot; 3-month deep journey</span></p>
+        <ul>
+          <li>12 private coaching sessions (biweekly)</li>
+          <li>Personalized morning ritual design</li>
+          <li>Full 30-Day Vitality Blueprint included</li>
+          <li>Breathwork &amp; cold therapy guides</li>
+          <li>Mindset &amp; affirmation workbook</li>
+          <li>WhatsApp voice access between sessions</li>
+          <li>30-day post-program follow-up</li>
+        </ul>
+        <a class="btn" href="mailto:brian@zodiacabundance.com?subject=The%2090-Day%20Transformation%20—%20%241497">Transform my life</a>
+      </div>
+      <div class="card">
+        <p class="tag">Premium</p>
+        <h3>The Longevity Partnership</h3>
+        <p class="price">$3,997 <span>&middot; 6-month deep mentorship</span></p>
+        <ul>
+          <li>Weekly private sessions with Ron</li>
+          <li>Full lifestyle audit &amp; redesign</li>
+          <li>All program materials &mdash; full access</li>
+          <li>Priority WhatsApp (voice &amp; text)</li>
+          <li>Deep personal vision &amp; goal work</li>
+          <li>Personalized longevity action plan</li>
+          <li>Lifetime access to future resources</li>
+        </ul>
+        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=The%20Longevity%20Partnership%20—%20%243997">Claim my spot</a>
+      </div>
+    </div>
+    <p style="margin-top: 28px; text-align: center;">Not sure where to start? <a href="mailto:brian@zodiacabundance.com?subject=Free%20Vitality%20Conversation%20with%20Ron">Book a free 30-minute Vitality Conversation with Ron</a> &mdash; no pressure, just a conversation.</p>
   </div>
 </section>
 
@@ -397,14 +485,23 @@
         <p class="kicker">About Ron</p>
         <h2>The 85-year-old who feels 25</h2>
         <p>Ron McLeod is Brian Wilson&rsquo;s great friend and walking buddy in Salvador, Brazil &mdash; and Brian calls him his twin brother. Ron&rsquo;s days are built around movement: long walks, a cold shower, grounding, stretching, and a morning ritual he has now done for over 500 days in a row.</p>
-        <p>He doesn&rsquo;t sell a secret. He lives a routine &mdash; and this site is that routine, filmed and written down so other people can try it for themselves. At 69, Ron climbed 103 floors to the top of the Willis Tower in Chicago in 28 minutes. At 70, he did it again &mdash; faster than his own sons, 40 years younger. He was born in 1941. Ron has lived in Canada, in the United States, and now in Brazil &mdash; teaching, selling, raising a family &mdash; and it took decades of living to arrive at the simple practices that now define his life.</p>
+        <p>He doesn&rsquo;t sell a secret. He lives a routine &mdash; and this site is that routine, filmed and written down so other people can try it for themselves. At 69, Ron climbed 103 floors to the top of the Willis Tower in Chicago in 28 minutes. At 70, he did it again &mdash; faster than his own sons, 40 years younger. He was born March 19, 1941. He trained alongside Tony Robbins &mdash; Anthony Robbins Foundation. Ron has lived in Canada, in the United States, and now in Brazil &mdash; teaching, selling, raising a family &mdash; and it took decades of living to arrive at the simple practices that now define his life.</p>
+        <figure class="about-photo" style="max-width: 420px;">
+          <img src="ron-skyrise-chicago.jpg" alt="Ron McLeod after the Skyrise Chicago stair climb">
+          <figcaption>Ron after the Skyrise Chicago climb &mdash; 103 floors in 28 minutes, at 69.</figcaption>
+        </figure>
+        <blockquote class="quote">&ldquo;I have never once woken up and wished I hadn't. Every morning is a new canvas, and I have learned to paint it with intention, gratitude, and joy.&rdquo;<cite>&mdash; Ron McLeod, Salvador, Brazil</cite></blockquote>
         <p>Brian built Live Like Ron with Ron in June 2026, after years of walking beside him and watching what the habits actually do.</p>
       </div>
       <div>
+        <figure class="about-photo">
+          <img src="ron-portrait.jpg" alt="Portrait of Ron McLeod">
+          <figcaption>Ron, 85 &mdash; born March 19, 1941.</figcaption>
+        </figure>
         <div class="facts">
         <h3>Ron, by his own numbers</h3>
         <ul>
-          <li><strong>85 years old</strong> &mdash; says he feels 25 (born 1941)</li>
+          <li><strong>85 years old</strong> &mdash; says he feels 25 (born March 19, 1941)</li>
           <li><strong>Willis Tower, Chicago</strong> &mdash; climbed 103 floors in 28 minutes at 69; again at 70, faster than his sons</li>
           <li><strong>10+ km walked a day</strong> &mdash; 810 consecutive days and counting</li>
           <li><strong>500+ days</strong> of the morning ritual, in a row</li>
@@ -413,6 +510,10 @@
           <li><strong>Based in Salvador, Brazil</strong> &mdash; coaching delivered by Zoom, worldwide</li>
         </ul>
         </div>
+        <figure class="about-photo" style="margin-top: 22px;">
+          <img src="ron-with-tony-robbins.jpg" alt="Ron McLeod with Tony Robbins">
+          <figcaption>With Tony Robbins &mdash; Ron trained alongside him with the Anthony Robbins Foundation.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -431,6 +532,7 @@
     <p class="kicker" style="color: var(--gold-soft);">Begin</p>
     <h2>Start with seven free days.</h2>
     <p>Try the ritual for a week. If it changes your mornings, the 30-day program &mdash; or a conversation with Ron himself &mdash; is waiting.</p>
+    <!-- TODO: replace this mailto with the Google Form link once created — see signup-form-setup.md -->
     <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Free%207-day%20longevity%20guide">Get the free 7-day guide</a>
     <p class="contact-line">Email <a href="mailto:brian@zodiacabundance.com">brian@zodiacabundance.com</a> &middot; Phone <a href="tel:+17702095330">(770) 209-5330</a> &middot; YouTube <a href="https://www.youtube.com/@ronmcleodlongevity" target="_blank" rel="noopener">@RonMcleodLongevity</a></p>
   </div>
