@@ -7,14 +7,16 @@
 <meta name="description" content="Ron McLeod tem 85 anos e se sente com 25. Seu ritual matinal, seus hábitos diários e os programas de longevidade construídos sobre eles — um guia gratuito de 7 dias, um programa de 30 dias e acompanhamento personalizado com Ron por Zoom.">
 <style>
   :root {
-    --forest: #1d3a2f;
-    --forest-deep: #12261e;
-    --gold: #c9a227;
+    --forest: #0F6E56;
+    --forest-deep: #085041;
+    --green-mid: #1D9E75;
+    --gold: #C9A84C;
     --gold-soft: #e8d9a0;
-    --cream: #faf7f0;
-    --ink: #22302a;
+    --cream: #FAF8F3;
+    --ink: #1C1C1C;
     --muted: #5c6b62;
     --line: #e3ddd0;
+    --warm: #F2EDE3;
     --white: #ffffff;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -192,10 +194,20 @@
   .facts li { padding: 9px 0; border-top: 1px solid var(--line); font-size: 0.98rem; }
   .facts li:first-child { border-top: none; }
   .facts strong { color: var(--forest-deep); }
+  .hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 44px; align-items: center; }
+  @media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } }
+  .hero-photo img { width: 100%; max-width: 360px; border-radius: 8px; display: block; }
+  .hero-photo figcaption { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.88rem; color: #b9c8bd; margin-top: 10px; }
+  .about-photo img { width: 100%; border-radius: 8px; display: block; }
+  .about-photo figcaption { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.88rem; color: var(--muted); margin-top: 8px; }
+  .about-photo { margin-bottom: 22px; }
+  .quote { font-size: 1.25rem; font-style: italic; color: var(--forest-deep); border-left: 4px solid var(--gold); padding: 6px 0 6px 20px; margin: 22px 0; }
+  .quote cite { display: block; font-size: 0.9rem; font-style: normal; font-family: 'Helvetica Neue', Arial, sans-serif; color: var(--muted); margin-top: 8px; }
+
 
   /* Guardrails */
   .note {
-    background: #f4efe2;
+    background: var(--warm);
     border-left: 4px solid var(--gold);
     padding: 22px 26px;
     border-radius: 0 6px 6px 0;
@@ -235,6 +247,7 @@
     <nav>
       <a href="#ritual">O Ritual</a>
       <a href="#programs">Programas</a>
+      <a href="#coaching">Coaching</a>
       <a href="#about">Sobre Ron</a>
       <a href="#contact">Contato</a>
       <a href="/">English</a>
@@ -243,14 +256,21 @@
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Ron McLeod Longevity &middot; Salvador, Brasil</p>
-    <h1>85 anos. Sente-se com 25.</h1>
-    <p class="lede">Ron McLeod caminha mais de 10 quil&ocirc;metros por dia, faz seu ritual matinal h&aacute; mais de 500 dias seguidos e diz que se sente com 25 anos aos 85. Este &eacute; o estilo de vida, os rituais matinais e os h&aacute;bitos di&aacute;rios por tr&aacute;s disso &mdash; filmados onde Ron os vive, em Salvador, Brasil.</p>
-    <div class="cta-row">
-      <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Guia%20gratuito%20de%20longevidade%20de%207%20dias">Receber o guia gratuito de 7 dias</a>
-      <a class="btn-ghost" href="#ritual">Assistir ao ritual matinal</a>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Ron McLeod Longevity &middot; Salvador, Brasil</p>
+      <h1>85 anos. Sente-se com 25.</h1>
+      <p class="lede">Ron McLeod caminha mais de 10 quil&ocirc;metros por dia, faz seu ritual matinal h&aacute; mais de 500 dias seguidos e diz que se sente com 25 anos aos 85. Este &eacute; o estilo de vida, os rituais matinais e os h&aacute;bitos di&aacute;rios por tr&aacute;s disso &mdash; filmados onde Ron os vive, em Salvador, Brasil.</p>
+      <div class="cta-row">
+        <!-- TODO: replace this mailto with the Google Form link once created — see signup-form-setup.md -->
+        <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Guia%20gratuito%20de%20longevidade%20de%207%20dias">Receber o guia gratuito de 7 dias</a>
+        <a class="btn-ghost" href="#ritual">Assistir ao ritual matinal</a>
+      </div>
     </div>
+    <figure class="hero-photo">
+      <img src="../ron-hero-workout-outdoors.jpg" alt="Ron McLeod fazendo mergulhos nas barras ao ar livre em Salvador, Brasil">
+      <figcaption>Ron, 85 anos, nas barras ao ar livre em Salvador &mdash; descal&ccedil;o, todas as manh&atilde;s.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -327,27 +347,41 @@
           <li><strong>Dia 6 &mdash; Conex&atilde;o e Prop&oacute;sito</strong></li>
           <li><strong>Dia 7 &mdash; Vivendo o Projeto:</strong> sua pr&aacute;tica para sempre</li>
         </ul>
+        <!-- TODO: replace this mailto with the Google Form link once created — see signup-form-setup.md -->
         <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Guia%20gratuito%20de%20longevidade%20de%207%20dias">Enviar o guia gratuito</a>
+      </div>
+
+      <div class="card">
+        <p class="tag">Comece pequeno &middot; $7</p>
+        <h3>Kit Inicial do Ritual Matinal</h3>
+        <p class="price">$7</p>
+        <p>O ritual matinal de Ron em 6 passos, em um in&iacute;cio r&aacute;pido de 7 dias que voc&ecirc; pode segurar nas m&atilde;os. O ritual completo com instru&ccedil;&otilde;es claras, 7 afirma&ccedil;&otilde;es de poder (uma por dia), um checklist de 7 dias e um rastreador di&aacute;rio imprim&iacute;vel. O primeiro pequeno passo &mdash; e o primeiro pequeno sim.</p>
+        <ul>
+          <li><strong>O ritual em 6 passos, completo:</strong> sil&ecirc;ncio, aterramento, respira&ccedil;&atilde;o profunda, &aacute;gua fria, movimento, afirma&ccedil;&otilde;es &mdash; com tempos.</li>
+          <li><strong>7 afirma&ccedil;&otilde;es de poder:</strong> uma por dia, tiradas do curso de Ron.</li>
+          <li><strong>Checklist de 7 dias + rastreador di&aacute;rio imprim&iacute;vel.</strong></li>
+        </ul>
+        <a class="btn-outline" href="https://buy.stripe.com/fZu28s7XL4kbcBz8oc7wA04" target="_blank" rel="noopener">Quero o kit inicial &mdash; $7</a>
       </div>
 
       <div class="card">
         <p class="tag">O programa completo</p>
         <h3>Programa de Longevidade de 30 Dias</h3>
-        <p class="price">$297</p>
-        <p>Trinta dias com Ron, uma mensagem por dia &mdash; o Projeto Vitalidade completo. Tr&ecirc;s fases que levam voc&ecirc; do primeiro ritual matinal a uma nova identidade. 30 a 45 minutos por dia, feito para os 45 a 65 anos: mente, movimento e nutri&ccedil;&atilde;o.</p>
+        <p class="price">$197</p>
+        <p>Trinta dias com Ron, uma mensagem por dia &mdash; o Projeto Vitalidade completo. Tr&ecirc;s fases que levam voc&ecirc; do primeiro ritual matinal a uma nova identidade. 30 a 45 minutos por dia, feito para os 45 a 65 anos: mente, movimento e nutri&ccedil;&atilde;o. Pagamento &uacute;nico, acesso vital&iacute;cio, com garantia de reembolso de 30 dias.</p>
         <ul>
           <li><strong>Fase 1 &mdash; Funda&ccedil;&atilde;o (Dias 1&ndash;10):</strong> respira&ccedil;&atilde;o, afirma&ccedil;&otilde;es, movimento suave, alimenta&ccedil;&atilde;o, &aacute;gua, sono e gratid&atilde;o &mdash; seu ritual matinal nasce.</li>
           <li><strong>Fase 2 &mdash; Avan&ccedil;o (Dias 11&ndash;20):</strong> atravesse a barreira, construa resist&ecirc;ncia, acalme o estresse, encontre seu prop&oacute;sito.</li>
           <li><strong>Fase 3 &mdash; Identidade (Dias 21&ndash;30):</strong> o ritual deixa de ser algo que voc&ecirc; faz e se torna quem voc&ecirc; &eacute;.</li>
           <li>Todos os dias: uma mensagem de Ron, um elemento do ritual matinal e um desafio di&aacute;rio.</li>
         </ul>
-        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=Programa%20de%20longevidade%20de%2030%20dias%20—%20%24297">Entrar no programa de 30 dias</a>
+        <a class="btn-outline" href="https://buy.stripe.com/8x23cw5PD3g7597eMA7wA03" target="_blank" rel="noopener">Entrar no programa de 30 dias</a>
       </div>
 
       <div class="card">
         <p class="tag">Individual &middot; Por Zoom</p>
         <h3>Acompanhamento Personalizado com Ron</h3>
-        <p class="price">Por plano <span>&mdash; pe&ccedil;a detalhes</span></p>
+        <p class="price">A partir de $497</p>
         <p>O acompanhamento pr&aacute;tico de Ron, individual, por Zoom. Um plano personalizado feito para o seu corpo, sua agenda e seu ponto de partida &mdash; com o pr&oacute;prio Ron acompanhando voc&ecirc;.</p>
         <ul>
           <li><strong>Plano personalizado</strong> &mdash; feito para voc&ecirc;, n&atilde;o pronto</li>
@@ -355,13 +389,67 @@
           <li><strong>Retorno direto</strong> sobre sua forma, sua rotina e seu progresso</li>
           <li><strong>Comece gr&aacute;tis:</strong> uma Conversa de Vitalidade de 30 minutos com Ron &mdash; uma conversa genu&iacute;na e sem press&atilde;o sobre onde voc&ecirc; est&aacute; e onde quer chegar</li>
         </ul>
-        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=Conversa%20de%20Vitalidade%20gratuita%20com%20Ron">Agende uma Conversa de Vitalidade gratuita</a>
+        <a class="btn-outline" href="#coaching">Ver os planos de coaching</a>
       </div>
     </div>
 
     <div class="note">
       <p><strong>O que isto &eacute; &mdash; e o que n&atilde;o &eacute;.</strong> Viva Como Ron &eacute; educa&ccedil;&atilde;o sobre o estilo de vida e os h&aacute;bitos de um homem, compartilhada por Ron e Brian. N&atilde;o &eacute; aconselhamento m&eacute;dico, diagn&oacute;stico ou tratamento, e n&atilde;o substitui seu m&eacute;dico &mdash; especialmente se voc&ecirc; tem press&atilde;o alta, problema card&iacute;aco ou toma medicamentos. Banhos frios, imers&atilde;o em &aacute;gua fria e rotinas intensas t&ecirc;m contraindica&ccedil;&otilde;es reais. Consulte seu m&eacute;dico antes de come&ccedil;ar qualquer coisa nova, e ou&ccedil;a seu corpo primeiro.</p>
     </div>
+  </div>
+</section>
+
+<section id="coaching">
+  <div class="wrap">
+    <p class="kicker">Acompanhamento individual com Ron</p>
+    <h2>Trabalhe com o pr&oacute;prio Ron</h2>
+    <p class="lead">As vagas de coaching de Ron s&atilde;o limitadas &mdash; ele trabalha com cada cliente pessoalmente, n&atilde;o por meio de assistentes ou programas automatizados. Escolha o n&iacute;vel de suporte que te chama. Cada plano come&ccedil;a com uma Conversa de Vitalidade gratuita de 30 minutos, para voc&ecirc;s saberem que &eacute; a escolha certa antes de pagar qualquer coisa.</p>
+    <div class="three-col">
+      <div class="card">
+        <p class="tag">Iniciante</p>
+        <h3>O Arranque da Vitalidade</h3>
+        <p class="price">$497 <span>&middot; programa de 30 dias</span></p>
+        <ul>
+          <li>4 sess&otilde;es privadas de 60 min com Ron</li>
+          <li>Projeto Vitalidade de 7 Manh&atilde;s completo</li>
+          <li>Biblioteca de &aacute;udio de afirma&ccedil;&otilde;es di&aacute;rias</li>
+          <li>Guia simples de nutri&ccedil;&atilde;o e dieta</li>
+          <li>Suporte por e-mail entre sess&otilde;es</li>
+        </ul>
+        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=O%20Arranque%20da%20Vitalidade%20—%20%24497">Come&ccedil;ar minha jornada</a>
+      </div>
+      <div class="card featured">
+        <p class="tag">&#9733; Mais popular</p>
+        <h3>A Transforma&ccedil;&atilde;o de 90 Dias</h3>
+        <p class="price">$1,497 <span>&middot; jornada profunda de 3 meses</span></p>
+        <ul>
+          <li>12 sess&otilde;es privadas de coaching (quinzenal)</li>
+          <li>Design de ritual matinal personalizado</li>
+          <li>Projeto Vitalidade de 30 Dias completo inclu&iacute;do</li>
+          <li>Guias de respira&ccedil;&atilde;o e terapia fria</li>
+          <li>Caderno de mentalidade e afirma&ccedil;&otilde;es</li>
+          <li>Acesso de voz pelo WhatsApp entre sess&otilde;es</li>
+          <li>Acompanhamento p&oacute;s-programa de 30 dias</li>
+        </ul>
+        <a class="btn" href="mailto:brian@zodiacabundance.com?subject=A%20Transforma%C3%A7%C3%A3o%20de%2090%20Dias%20—%20%241497">Transformar minha vida</a>
+      </div>
+      <div class="card">
+        <p class="tag">Premium</p>
+        <h3>A Parceria de Longevidade</h3>
+        <p class="price">$3,997 <span>&middot; mentoria profunda de 6 meses</span></p>
+        <ul>
+          <li>Sess&otilde;es privadas semanais com Ron</li>
+          <li>Auditoria e redesenho completo do estilo de vida</li>
+          <li>Todos os materiais do programa &mdash; acesso total</li>
+          <li>WhatsApp priorit&aacute;rio (voz e texto)</li>
+          <li>Trabalho profundo de vis&atilde;o e metas pessoais</li>
+          <li>Plano de a&ccedil;&atilde;o de longevidade personalizado</li>
+          <li>Acesso vital&iacute;cio a recursos futuros</li>
+        </ul>
+        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=A%20Parceria%20de%20Longevidade%20—%20%243997">Garantir minha vaga</a>
+      </div>
+    </div>
+    <p style="margin-top: 28px; text-align: center;">N&atilde;o sabe por onde come&ccedil;ar? <a href="mailto:brian@zodiacabundance.com?subject=Conversa%20de%20Vitalidade%20gratuita%20com%20Ron">Reserve uma Conversa de Vitalidade gratuita de 30 min com Ron</a> &mdash; sem press&atilde;o, apenas uma conversa.</p>
   </div>
 </section>
 
@@ -397,14 +485,23 @@
         <p class="kicker">Sobre Ron</p>
         <h2>O homem de 85 anos que se sente com 25</h2>
         <p>Ron McLeod &eacute; o grande amigo e companheiro de caminhada de Brian Wilson em Salvador, Brasil &mdash; e Brian o chama de irm&atilde;o g&ecirc;meo. Os dias de Ron s&atilde;o constru&iacute;dos em torno do movimento: longas caminhadas, banho frio, aterramento, alongamento e um ritual matinal que ele j&aacute; faz h&aacute; mais de 500 dias seguidos.</p>
-        <p>Ele n&atilde;o vende um segredo. Ele vive uma rotina &mdash; e este site &eacute; essa rotina, filmada e escrita para que outras pessoas possam experiment&aacute;-la. Aos 69 anos, Ron subiu 103 andares at&eacute; o topo da Willis Tower, em Chicago, em 28 minutos. Aos 70, fez de novo &mdash; mais r&aacute;pido que os pr&oacute;prios filhos, 40 anos mais jovens. Ele nasceu em 1941. Ron viveu no Canad&aacute;, nos Estados Unidos e agora no Brasil &mdash; ensinando, vendendo, criando fam&iacute;lia &mdash; e levou d&eacute;cadas de vida para chegar &agrave;s pr&aacute;ticas simples que hoje definem sua vida.</p>
+        <p>Ele n&atilde;o vende um segredo. Ele vive uma rotina &mdash; e este site &eacute; essa rotina, filmada e escrita para que outras pessoas possam experiment&aacute;-la. Aos 69 anos, Ron subiu 103 andares at&eacute; o topo da Willis Tower, em Chicago, em 28 minutos. Aos 70, fez de novo &mdash; mais r&aacute;pido que os pr&oacute;prios filhos, 40 anos mais jovens. Ele nasceu em 19 de mar&ccedil;o de 1941. Formado ao lado de Tony Robbins &mdash; Funda&ccedil;&atilde;o Anthony Robbins. Ron viveu no Canad&aacute;, nos Estados Unidos e agora no Brasil &mdash; ensinando, vendendo, criando fam&iacute;lia &mdash; e levou d&eacute;cadas de vida para chegar &agrave;s pr&aacute;ticas simples que hoje definem sua vida.</p>
+        <figure class="about-photo" style="max-width: 420px;">
+          <img src="../ron-skyrise-chicago.jpg" alt="Ron McLeod ap&oacute;s a subida da Skyrise Chicago">
+          <figcaption>Ron ap&oacute;s a subida da Skyrise Chicago &mdash; 103 andares em 28 minutos, aos 69.</figcaption>
+        </figure>
+        <blockquote class="quote">&ldquo;Nunca acordei desejando n&atilde;o ter acordado. Cada manh&atilde; &eacute; uma nova tela, e aprendi a pint&aacute;-la com inten&ccedil;&atilde;o, gratid&atilde;o e alegria.&rdquo;<cite>&mdash; Ron McLeod, Salvador, Brasil</cite></blockquote>
         <p>Brian criou o Viva Como Ron com Ron em junho de 2026, depois de anos caminhando ao lado dele e vendo o que os h&aacute;bitos realmente fazem.</p>
       </div>
       <div>
+        <figure class="about-photo">
+          <img src="../ron-portrait.jpg" alt="Retrato de Ron McLeod">
+          <figcaption>Ron, 85 anos &mdash; nascido em 19 de mar&ccedil;o de 1941.</figcaption>
+        </figure>
         <div class="facts">
         <h3>Ron, pelos pr&oacute;prios n&uacute;meros</h3>
         <ul>
-          <li><strong>85 anos</strong> &mdash; diz que se sente com 25 (nascido em 1941)</li>
+          <li><strong>85 anos</strong> &mdash; diz que se sente com 25 (nascido em 19 de mar&ccedil;o de 1941)</li>
           <li><strong>Willis Tower, Chicago</strong> &mdash; subiu 103 andares em 28 minutos aos 69; de novo aos 70, mais r&aacute;pido que os filhos</li>
           <li><strong>Mais de 10 km caminhados por dia</strong> &mdash; 810 dias seguidos e contando</li>
           <li><strong>Mais de 500 dias</strong> de ritual matinal, seguidos</li>
@@ -413,6 +510,10 @@
           <li><strong>Base em Salvador, Brasil</strong> &mdash; acompanhamento por Zoom, para o mundo todo</li>
         </ul>
         </div>
+        <figure class="about-photo" style="margin-top: 22px;">
+          <img src="../ron-with-tony-robbins.jpg" alt="Ron McLeod com Tony Robbins">
+          <figcaption>Com Tony Robbins &mdash; Ron se formou ao lado dele com a Funda&ccedil;&atilde;o Anthony Robbins.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -431,6 +532,7 @@
     <p class="kicker" style="color: var(--gold-soft);">Comece</p>
     <h2>Comece com sete dias gr&aacute;tis.</h2>
     <p>Experimente o ritual por uma semana. Se ele mudar suas manh&atilde;s, o programa de 30 dias &mdash; ou uma conversa com o pr&oacute;prio Ron &mdash; est&aacute; esperando.</p>
+    <!-- TODO: replace this mailto with the Google Form link once created — see signup-form-setup.md -->
     <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Guia%20gratuito%20de%20longevidade%20de%207%20dias">Receber o guia gratuito de 7 dias</a>
     <p class="contact-line">Email <a href="mailto:brian@zodiacabundance.com">brian@zodiacabundance.com</a> &middot; Telefone <a href="tel:+17702095330">(770) 209-5330</a> &middot; YouTube <a href="https://www.youtube.com/@ronmcleodlongevity" target="_blank" rel="noopener">@RonMcleodLongevity</a></p>
   </div>
